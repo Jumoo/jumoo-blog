@@ -75,7 +75,7 @@ It's built for Umbraco v17+ sites, though you can list any web site and get its 
 The portal comes as a `dotnet new` template, and needs the .NET 10 SDK:
 
 <pre class="nuget">
-dotnet new install uSync.Portal.Templates
+dotnet new install uSync.Portal.Templates@0.1.0-alpha
 dotnet new usync-portal -n MyPortal
 </pre>
 
