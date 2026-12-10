@@ -17,7 +17,11 @@ These releases are mostly about getting everything you have on v18 running on Um
 - [uSync.Complete 19.0.0](https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v19.0.0)
 - [uSync.Forms 19.0.0](https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0)
 - [uSync.Umbraco.Commerce 19.0.0](https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0)
+- [uSync.Engage 19.0.0](https://github.com/Jumoo/uSync.Engage/releases/tag/v19.0.0)
+- [uSync.AI 19.0.0](https://github.com/Jumoo/uSync.AI/releases/tag/v19.0.0)
+- [uSync.Automate 19.0.0](https://github.com/Jumoo/uSync.Automate/releases/tag/v19.0.0)
 - [Translation Manager 19.0.1](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1)
+- [Translation Manager Automate 19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Automate/releases/tag/v19.0.0)
 - [Maintenance Mode 19.0.0](https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0)
 - [Linked Pages 19.0.0](https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v19.0.0)
 
