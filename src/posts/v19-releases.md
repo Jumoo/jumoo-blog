@@ -1,6 +1,6 @@
 ---
 title: v19 Package Releases
-date: 2026-12-10 12:00:00
+date: 2026-12-10 11:15:00
 tags:
   - uSync
   - translations
@@ -13,11 +13,11 @@ These releases are mostly about getting everything you have on v18 running on Um
 
 ## Our v19 releases
 
-- [uSync 19.0.0](https://github.com/KevinJump/uSync/releases/tag/v19.0.0)
+- [uSync 19.0.0](https://github.com/Jumoo/uSync/releases/tag/v19.0.0)
 - [uSync.Complete 19.0.0](https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v19.0.0)
 - [uSync.Forms 19.0.0](https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0)
 - [uSync.Umbraco.Commerce 19.0.0](https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0)
-- [Translation Manager 19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0)
+- [Translation Manager 19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0) and [19.0.1](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1)
 - [Maintenance Mode 19.0.0](https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0)
 - [Linked Pages 19.0.0](https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v19.0.0)
 
