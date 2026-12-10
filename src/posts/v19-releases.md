@@ -25,14 +25,8 @@ These releases are mostly about getting everything you have on v18 running on Um
 
 All our Translation Manager connectors have a 19.0.0 release too:
 
-- [AI Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.AI/19.0.0)
-  - OpenAI
-  - Azure OpenAI
-  - Azure AI Foundry
-  - GitHub Models
-  - Ollama
-  - Google Gemini
-  - Anthropic Claude
+- [AI Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.AI/19.0.0)\
+  Supports: OpenAI, Azure OpenAI, Azure AI Foundry, GitHub Models, Ollama, Google Gemini and Anthropic Claude.
 - [Umbraco AI Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.UmbracoAi/19.0.0)
 - [DeepL Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.DeepL/19.0.0)
 - [Google Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.Google/19.0.0)
