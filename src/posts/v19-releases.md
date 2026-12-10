@@ -17,7 +17,7 @@ These releases are mostly about getting everything you have on v18 running on Um
 - [uSync.Complete 19.0.0](https://github.com/Jumoo/uSync.Complete.Issues/releases/tag/v19.0.0)
 - [uSync.Forms 19.0.0](https://github.com/Jumoo/uSync.Forms/releases/tag/v19.0.0)
 - [uSync.Umbraco.Commerce 19.0.0](https://github.com/Jumoo/uSync.Umbraco.Commerce/releases/tag/v19.0.0)
-- [Translation Manager 19.0.0](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.0) and [19.0.1](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1)
+- [Translation Manager 19.0.1](https://github.com/Jumoo/Jumoo.TranslationManager.Issues/releases/tag/v19.0.1)
 - [Maintenance Mode 19.0.0](https://github.com/Jumoo/Our.Umbraco.MaintenanceMode/releases/tag/v19.0.0)
 - [Linked Pages 19.0.0](https://github.com/Jumoo/Our.Umbraco.LinkedPages/releases/tag/v19.0.0)
 
@@ -37,7 +37,7 @@ All our Translation Manager connectors have a 19.0.0 release too:
 - [XLIFF Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.Xliff/19.0.0)
 - [Passthrough Connector](https://www.nuget.org/packages/Jumoo.TranslationManager.Passthrough/19.0.0)
 
-Translation Manager comes with the AI, DeepL, Google, Microsoft, XLIFF and Passthrough connectors built in. 19.0.0 ships with their 18.x versions, which run fine on 19. Translation Manager 19.0.1 swaps in the 19.0.0 connectors, so if you install the main `Jumoo.TranslationManager` package, that's the one to go for.
+Translation Manager comes with the AI, DeepL, Google, Microsoft, XLIFF and Passthrough connectors built in. Install 19.0.1, which includes the 19.0.0 versions of those connectors.
 
 _You can see the latest version of every package on [releases.jumoo.co.uk](https://releases.jumoo.co.uk)._
 
